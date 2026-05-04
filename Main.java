@@ -28,7 +28,7 @@ public class Main{
 			int unitChoice = bm.getUnitChoice(sc);
 			double weight = (unitChoice == 1) ? bm.getValidInput(sc,"Enter your weight in kilograms: ",10,600)
 			          :bm.getValidInput(sc,"Enter you weight in pounds", 22,1300);
-			double height = (unitChoice == 1) ? bm.getValidInput(sc,"Enter your weight in meters: ",0.5,2.5)
+			double height = (unitChoice == 1) ? bm.getValidInput(sc,"Enter your height in meters: ",0.5,2.5)
 			          :bm.getValidInput(sc,"Enter you height in inches", 20,100);
 			double bmi = bm.calculateBMI(unitChoice, weight, height);
 			//User Output
